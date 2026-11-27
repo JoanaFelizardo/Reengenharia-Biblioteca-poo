@@ -1,0 +1,397 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" modified="2026-11-04T12:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="uml" name="Classes UML 2.5.1">
+    <mxGraphModel dx="1500" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3600" pageHeight="2620" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="page-banner" value="SISTEMA LEGADO · DIAGRAMA DE CLASSES UML 2.5.1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#24415f;strokeColor=#24415f;fontColor=#FFFFFF;fontStyle=1;fontSize=34;align=left;verticalAlign=middle;spacingLeft=35;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="3560" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="page-caption" value="Modelo do código legado; CategoriaLeitor, Modalidade, EstadoEmprestimo e ResumoRegistro são aliases TypeScript" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#DFE8F0;fontSize=19;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="83" width="3500" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="190" width="620" height="340" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-head" value="&lt;b&gt;Filial&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="0" y="0" width="620" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-filial">
+          <mxGeometry x="0" y="58" width="620" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-filial">
+          <mxGeometry x="0" y="126" width="620" height="214" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-a0" value="+codigo: string {readOnly}" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="58" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-a1" value="+nome: string" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="92" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-o0" value="+Filial(codigo: string, nome: string)" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="126" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-o1" value="+incluir(exemplar: Exemplar): void" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="160" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-o2" value="+retirar(patrimonio: string): Exemplar" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="194" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-o3" value="+consultar(patrimonio: string): Exemplar [0..1]" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="228" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-o4" value="+possui(patrimonio: string): boolean" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="262" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-filial-o5" value="+quantidade(): number" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-filial">
+          <mxGeometry x="13" y="296" width="595" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="940" y="190" width="600" height="204" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar-head" value="&lt;b&gt;Exemplar&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-exemplar">
+          <mxGeometry x="0" y="0" width="600" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-exemplar">
+          <mxGeometry x="0" y="58" width="600" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-exemplar">
+          <mxGeometry x="0" y="160" width="600" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar-a0" value="+patrimonio: string {readOnly}" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-exemplar">
+          <mxGeometry x="13" y="58" width="575" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar-a1" value="+titulo: string" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-exemplar">
+          <mxGeometry x="13" y="92" width="575" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar-a2" value="+emprestado: boolean = false" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-exemplar">
+          <mxGeometry x="13" y="126" width="575" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-exemplar-o0" value="+Exemplar(patrimonio: string, titulo: string)" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-exemplar">
+          <mxGeometry x="13" y="160" width="575" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1800" y="190" width="610" height="238" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-head" value="&lt;b&gt;Leitor&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="0" y="0" width="610" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="0" y="58" width="610" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="0" y="160" width="610" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-a0" value="+matricula: string {readOnly}" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="13" y="58" width="585" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-a1" value="+nome: string" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="13" y="92" width="585" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-a2" value="+categoria: CategoriaLeitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="13" y="126" width="585" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-o0" value="+Leitor(matricula: string, nome: string," style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="13" y="160" width="585" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-leitor-o1" value="  categoria: CategoriaLeitor)" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-leitor">
+          <mxGeometry x="13" y="194" width="585" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-atendente" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="2760" y="190" width="600" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-atendente-head" value="&lt;b&gt;Atendente&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-atendente">
+          <mxGeometry x="0" y="0" width="600" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-atendente-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-atendente">
+          <mxGeometry x="0" y="58" width="600" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-atendente-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-atendente">
+          <mxGeometry x="0" y="126" width="600" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-atendente-a0" value="+matricula: string {readOnly}" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-atendente">
+          <mxGeometry x="13" y="58" width="575" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-atendente-a1" value="+nome: string" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-atendente">
+          <mxGeometry x="13" y="92" width="575" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-atendente-o0" value="+Atendente(matricula: string, nome: string)" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-atendente">
+          <mxGeometry x="13" y="126" width="575" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="770" width="860" height="238" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao-head" value="&lt;b&gt;CentralCirculacao&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-centralcirculacao">
+          <mxGeometry x="0" y="0" width="860" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-centralcirculacao">
+          <mxGeometry x="0" y="58" width="860" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-centralcirculacao">
+          <mxGeometry x="0" y="92" width="860" height="146" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao-o0" value="+abrir(filial: Filial, codigo: string, patrimonio: string," style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-centralcirculacao">
+          <mxGeometry x="13" y="92" width="835" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao-o1" value="  leitor: Leitor, atendente: Atendente, modalidade: Modalidade): Emprestimo" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-centralcirculacao">
+          <mxGeometry x="13" y="126" width="835" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao-o2" value="+calcularPrazo(modalidade: Modalidade, categoria: CategoriaLeitor): number" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-centralcirculacao">
+          <mxGeometry x="13" y="160" width="835" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-centralcirculacao-o3" value="+publicar(emprestimo: Emprestimo): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-centralcirculacao">
+          <mxGeometry x="13" y="194" width="835" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="745" width="1000" height="374" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-head" value="&lt;b&gt;Emprestimo&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="0" y="0" width="1000" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="0" y="58" width="1000" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="0" y="160" width="1000" height="214" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-a0" value="+codigo: string {readOnly}" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="58" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-a1" value="+estado: EstadoEmprestimo = ATIVO" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="92" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-a2" value="+modalidade: Modalidade" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="126" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-o0" value="+Emprestimo(codigo: string, exemplar: Exemplar, leitor: Leitor," style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="160" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-o1" value="  atendente: Atendente, modalidade: Modalidade)" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="194" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-o2" value="+renovar(diasAdicionais: number): void" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="228" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-o3" value="+devolver(diasAtraso: number): void" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="262" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-o4" value="+consultarEstado(): EstadoEmprestimo" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="296" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimo-o5" value="+listarRenovacoes(): ReadonlyArray&amp;lt;{ numero: number; diasAdicionais: number }&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimo">
+          <mxGeometry x="13" y="330" width="975" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-renovacao" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="2750" y="790" width="670" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-renovacao-head" value="&lt;b&gt;Renovacao&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-renovacao">
+          <mxGeometry x="0" y="0" width="670" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-renovacao-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-renovacao">
+          <mxGeometry x="0" y="58" width="670" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-renovacao-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-renovacao">
+          <mxGeometry x="0" y="126" width="670" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-renovacao-a0" value="+numero: number" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-renovacao">
+          <mxGeometry x="13" y="58" width="645" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-renovacao-a1" value="+diasAdicionais: number" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-renovacao">
+          <mxGeometry x="13" y="92" width="645" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-renovacao-o0" value="+Renovacao(numero: number, diasAdicionais: number)" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-renovacao">
+          <mxGeometry x="13" y="126" width="645" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimobalcao" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="1450" width="670" height="136" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimobalcao-head" value="&lt;b&gt;EmprestimoBalcao&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-emprestimobalcao">
+          <mxGeometry x="0" y="0" width="670" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimobalcao-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-emprestimobalcao">
+          <mxGeometry x="0" y="58" width="670" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimobalcao-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-emprestimobalcao">
+          <mxGeometry x="0" y="92" width="670" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-emprestimobalcao-o0" value="+devolver(diasAtraso: number): void" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-emprestimobalcao">
+          <mxGeometry x="13" y="92" width="645" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-consultacadastro" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1785" width="800" height="204" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-consultacadastro-head" value="&lt;b&gt;ConsultaCadastro&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-consultacadastro">
+          <mxGeometry x="0" y="0" width="800" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-consultacadastro-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-consultacadastro">
+          <mxGeometry x="0" y="58" width="800" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-consultacadastro-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-consultacadastro">
+          <mxGeometry x="0" y="92" width="800" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-consultacadastro-o0" value="+consultarRegularidade(matricula: string): boolean" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-consultacadastro">
+          <mxGeometry x="13" y="92" width="775" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-consultacadastro-o1" value="+salvarRegistro(resumo: ResumoRegistro): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-consultacadastro">
+          <mxGeometry x="13" y="126" width="775" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-consultacadastro-o2" value="+enviarAviso(matricula: string, mensagem: string): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-consultacadastro">
+          <mxGeometry x="13" y="160" width="775" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-arquivoemprestimos" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="1785" width="820" height="204" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-arquivoemprestimos-head" value="&lt;b&gt;ArquivoEmprestimos&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-arquivoemprestimos">
+          <mxGeometry x="0" y="0" width="820" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-arquivoemprestimos-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-arquivoemprestimos">
+          <mxGeometry x="0" y="58" width="820" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-arquivoemprestimos-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-arquivoemprestimos">
+          <mxGeometry x="0" y="92" width="820" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-arquivoemprestimos-o0" value="+consultarRegularidade(matricula: string): boolean" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-arquivoemprestimos">
+          <mxGeometry x="13" y="92" width="795" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-arquivoemprestimos-o1" value="+salvarRegistro(resumo: ResumoRegistro): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-arquivoemprestimos">
+          <mxGeometry x="13" y="126" width="795" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-arquivoemprestimos-o2" value="+enviarAviso(matricula: string, mensagem: string): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-arquivoemprestimos">
+          <mxGeometry x="13" y="160" width="795" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-mensagerialeitor" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="2620" y="1785" width="830" height="204" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-mensagerialeitor-head" value="&lt;b&gt;MensageriaLeitor&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-mensagerialeitor">
+          <mxGeometry x="0" y="0" width="830" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-mensagerialeitor-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-mensagerialeitor">
+          <mxGeometry x="0" y="58" width="830" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-mensagerialeitor-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-mensagerialeitor">
+          <mxGeometry x="0" y="92" width="830" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-mensagerialeitor-o0" value="+consultarRegularidade(matricula: string): boolean" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-mensagerialeitor">
+          <mxGeometry x="13" y="92" width="805" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-mensagerialeitor-o1" value="+salvarRegistro(resumo: ResumoRegistro): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-mensagerialeitor">
+          <mxGeometry x="13" y="126" width="805" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-mensagerialeitor-o2" value="+enviarAviso(matricula: string, mensagem: string): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-mensagerialeitor">
+          <mxGeometry x="13" y="160" width="805" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-operacoesbiblioteca" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="2360" width="910" height="204" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-operacoesbiblioteca-head" value="«interface»&lt;div&gt;&lt;b&gt;OperacoesBiblioteca&lt;/b&gt;&lt;/div&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" vertex="1" parent="uml-operacoesbiblioteca">
+          <mxGeometry x="0" y="0" width="910" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-operacoesbiblioteca-attrs" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-operacoesbiblioteca">
+          <mxGeometry x="0" y="58" width="910" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-operacoesbiblioteca-ops" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" vertex="1" parent="uml-operacoesbiblioteca">
+          <mxGeometry x="0" y="92" width="910" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-operacoesbiblioteca-o0" value="+consultarRegularidade(matricula: string): boolean" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-operacoesbiblioteca">
+          <mxGeometry x="13" y="92" width="885" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-operacoesbiblioteca-o1" value="+salvarRegistro(resumo: ResumoRegistro): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-operacoesbiblioteca">
+          <mxGeometry x="13" y="126" width="885" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml-operacoesbiblioteca-o2" value="+enviarAviso(matricula: string, mensagem: string): Promise&amp;lt;void&amp;gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" vertex="1" parent="uml-operacoesbiblioteca">
+          <mxGeometry x="13" y="160" width="885" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-filial-exemplar" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=1.00000;exitY=0.52059;exitPerimeter=0;entryX=0.00000;entryY=0.51961;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-filial" target="uml-exemplar">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-central-filial" value="«use»" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=open;endFill=0;exitX=0.20000;exitY=0.00000;exitPerimeter=0;entryX=0.34032;entryY=1.00000;entryPerimeter=0;fontColor=#34516D;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uml-centralcirculacao" target="uml-filial">
+          <mxGeometry relative="1" as="geometry" x="0" y="-18">
+            <Array as="points">
+              <mxPoint x="312" y="630"/>
+              <mxPoint x="265" y="630"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-central-emprestimo" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=1.00000;exitY=0.47899;exitPerimeter=0;entryX=0.00000;entryY=0.51070;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-centralcirculacao" target="uml-emprestimo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-emprestimo-exemplar" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.22000;exitY=0.00000;exitPerimeter=0;entryX=0.75000;entryY=1.00000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-emprestimo" target="uml-exemplar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1590" y="620"/>
+              <mxPoint x="1380" y="620"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-emprestimo-leitor" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.51000;exitY=0.00000;exitPerimeter=0;entryX=0.28033;entryY=1.00000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-emprestimo" target="uml-leitor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1880" y="622"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-emprestimo-atendente" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.81000;exitY=0.00000;exitPerimeter=0;entryX=0.51000;entryY=1.00000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-emprestimo" target="uml-atendente">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2180" y="599"/>
+              <mxPoint x="3065" y="599"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-emprestimo-renovacao" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=1.00000;exitY=0.52941;exitPerimeter=0;entryX=0.00000;entryY=0.60000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-emprestimo" target="uml-renovacao">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-central-consulta" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.16977;exitY=1.00000;exitPerimeter=0;entryX=0.25000;entryY=0.00000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-centralcirculacao" target="uml-consultacadastro">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="286" y="1660"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-central-arquivo" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.56977;exitY=1.00000;exitPerimeter=0;entryX=0.36951;entryY=0.00000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-centralcirculacao" target="uml-arquivoemprestimos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="1605"/>
+              <mxPoint x="1540" y="1605"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-central-mensageria" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.86977;exitY=1.00000;exitPerimeter=0;entryX=0.63012;entryY=0.00000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" edge="1" parent="1" source="uml-centralcirculacao" target="uml-mensagerialeitor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="887" y="1620"/>
+              <mxPoint x="3140" y="1620"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-balcao-generaliza" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;endArrow=block;endFill=0;endSize=20;exitX=0.50000;exitY=0.00000;exitPerimeter=0;entryX=0.56500;entryY=1.00000;entryPerimeter=0;" edge="1" parent="1" source="uml-emprestimobalcao" target="uml-emprestimo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-consulta-realiza" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=block;endFill=0;endSize=20;exitX=0.50000;exitY=1.00000;exitPerimeter=0;entryX=0.13956;entryY=0.00000;entryPerimeter=0;" edge="1" parent="1" source="uml-consultacadastro" target="uml-operacoesbiblioteca">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="2215"/>
+              <mxPoint x="1460" y="2215"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-arquivo-realiza" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=block;endFill=0;endSize=20;exitX=0.50000;exitY=1.00000;exitPerimeter=0;entryX=0.48022;entryY=0.00000;entryPerimeter=0;" edge="1" parent="1" source="uml-arquivoemprestimos" target="uml-operacoesbiblioteca">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1650" y="2250"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-mensageria-realiza" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=block;endFill=0;endSize=20;exitX=0.50000;exitY=1.00000;exitPerimeter=0;entryX=0.85055;entryY=0.00000;entryPerimeter=0;" edge="1" parent="1" source="uml-mensagerialeitor" target="uml-operacoesbiblioteca">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3035" y="2285"/>
+              <mxPoint x="2120" y="2285"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      <mxCell id="endpoint-filial-exemplar-0" value="+exemplares" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-filial-exemplar"><mxGeometry x="0.720" y="0" width="132" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-filial-exemplar-1" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-filial-exemplar"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-filial-exemplar-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-filial-exemplar"><mxGeometry x="-0.90" y="0" width="65" height="29" relative="1" as="geometry"><mxPoint x="12" y="27" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-emprestimo-0" value="+emprestimos" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-emprestimo"><mxGeometry x="0.720" y="0" width="144" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-emprestimo-1" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-emprestimo"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-exemplar-0" value="+exemplar" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-exemplar"><mxGeometry x="0.720" y="0" width="108" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-exemplar-1" value="1" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-exemplar"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-leitor-0" value="+leitor" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-leitor"><mxGeometry x="0.720" y="0" width="84" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-leitor-1" value="1" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-leitor"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-atendente-0" value="+atendente" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-atendente"><mxGeometry x="0.720" y="0" width="120" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-atendente-1" value="1" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-atendente"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-renovacao-0" value="+renovacoes" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-renovacao"><mxGeometry x="0.720" y="0" width="132" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-renovacao-1" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-renovacao"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-consulta-0" value="+consulta" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-consulta"><mxGeometry x="0.720" y="0" width="108" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-consulta-1" value="1" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-consulta"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-arquivo-0" value="+arquivo" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-arquivo"><mxGeometry x="0.720" y="0" width="96" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-arquivo-1" value="1" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-arquivo"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-mensageria-0" value="+mensageria" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-mensageria"><mxGeometry x="0.720" y="0" width="132" height="29" relative="1" as="geometry"><mxPoint x="14" y="-22" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-mensageria-1" value="1" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-mensageria"><mxGeometry x="0.900" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="14" y="21" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-emprestimo-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-emprestimo"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="6" y="-46" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-exemplar-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-exemplar"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="-91" y="-49" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-leitor-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-leitor"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="-88" y="-49" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-atendente-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-atendente"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="-95" y="-49" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-emprestimo-renovacao-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-emprestimo-renovacao"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="20" y="-49" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-consulta-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-consulta"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="-65" y="17" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-arquivo-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-arquivo"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="-70" y="17" as="offset"/></mxGeometry></mxCell><mxCell id="endpoint-central-mensageria-start" value="0..*" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" vertex="1" connectable="0" parent="edge-central-mensageria"><mxGeometry x="-0.90" y="0" width="75" height="29" relative="1" as="geometry"><mxPoint x="-70" y="17" as="offset"/></mxGeometry></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

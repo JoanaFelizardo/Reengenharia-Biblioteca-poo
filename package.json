@@ -1,0 +1,5 @@
+{
+  "name": "avaliacao-poo-biblioteca-legado", "private": true, "version": "1.0.0", "type": "module",
+  "scripts": { "test": "vitest run", "typecheck": "tsc --noEmit" },
+  "devDependencies": { "typescript": "^5.7.3", "vitest": "^4.0.0" }
+}
