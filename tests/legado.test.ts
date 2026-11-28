@@ -3,7 +3,8 @@ import { Exemplar, Filial, Leitor, Atendente, CentralCirculacao } from '../src/l
 
 function criarCenario() {
   const filial = new Filial('F1','Centro');
-  const exemplar = new Exemplar('PAT-1','Algoritmos');filial.incluir(exemplar);
+  const exemplar = new Exemplar('PAT-1','Algoritmos');
+  filial.incluir(exemplar);
   const leitor = new Leitor('L1','Ana','COMUM');
   const atendente = new Atendente('A1','Lia');
   
@@ -13,7 +14,7 @@ function criarCenario() {
 describe('Caracterização: comportamentos válidos do legado', () => {
 
   it('inclui e consulta um exemplar no acervo', () => {
-    const c=criarCenario();
+    const c = criarCenario();
 
     expect(c.filial.quantidade()).toBe(1);
     expect(c.filial.consultar('PAT-1')).toBe(c.exemplar);
