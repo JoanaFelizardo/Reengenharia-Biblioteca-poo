@@ -1,33 +1,37 @@
-# Diagnóstico SOLID e Decisões de Reengenharia
+# Decisões Arquiteturais e de Refatoração — Sistema de Biblioteca
 
-Este documento registra as violações arquiteturais identificadas no sistema legado (`src/legado.ts` e `docs/legado-completo.drawio`) e as decisões de projeto adotadas para atender aos contratos R01–R20.
+## 1. Diagnóstico do Código Legado e Problemas Resolvidos
 
-## 1. Princípio da Responsabilidade Única (SRP)
-* **Local e evidência:** Em `src/legado.ts`, `CentralCirculacao` concentra abertura de empréstimos (`abrir`), cálculo de regras de prazo (`calcularPrazo`) e orquestração externa (`publicar`). Além disso, `Exemplar.emprestado`, `Filial.exemplares`, `Emprestimo.estado`, `Emprestimo.renovacoes`, `Emprestimo.modalidade`, `Emprestimo.exemplar`, `Emprestimo.leitor`, `Emprestimo.atendente` e os campos de `Renovacao` são públicos e mutáveis, assim como os atributos `nome` e `titulo` das entidades.
-* **Consequência:** Qualquer mudança nas regras de prazo ou de publicação exige alterar `CentralCirculacao`, e clientes externos podem corromper invariantes de disponibilidade, acervo ou histórico diretamente.
-* **Decisão:** Extrair cálculo de prazos para `PoliticaPrazo` e publicação assíncrona para `PublicadorEmprestimo`. Tornar `nome`, `titulo` e `categoria` imutáveis (`{readOnly}`), proteger coleções/vínculos com papéis privados e expor `Emprestimo.resumo()` para evitar quebra de encapsulamento.
+Na versão inicial de `src/legado.ts` (registrada no histórico inicial do repositório Git), o domínio apresentava acoplamento alto, violação de encapsulamento e regras de negócio espalhadas:
 
-## 2. Princípio Aberto/Fechado (OCP)
-* **Local e evidência:** `CentralCirculacao.calcularPrazo` utiliza um `switch` rígido sobre `modalidade` (`'REGULAR'` e `'RAPIDO'`) somado a um operador ternário fixo (`categoria === 'DOCENTE' ? 3 : 0`) fora do bloco condicional.
-* **Consequência:** A regra de categoria fica acoplada ao cálculo centralizado, exigindo modificar `CentralCirculacao` para introduzir novas políticas ou variar prazos por categoria.
-* **Decisão:** Definir a interface `PoliticaPrazo` (`calcularPrazoBase(categoria): number`), onde cada implementação carrega sua própria tabela (`PoliticaRegular`: 14/17 dias; `PoliticaRapido`: 7/10 dias), injetada polimorficamente no `Emprestimo` (R16).
+* **Estruturas condicionais rígidas (`switch`):** O cálculo de prazos base dependia de condicionais explícitas por categoria e tipo de empréstimo (`EmprestimoBalcao`), violando o Princípio Aberto/Fechado (OCP).
+* **Acoplamento direto com infraestrutura:** Serviços de verificação e persistência eram instanciados diretamente no fluxo principal (como `new ConsultaCadastro()`), dificultando testes unitários isolados e violando o Princípio da Inversão de Dependência (DIP).
+* **Estado mutável e sem proteção de invariantes:** Atributos de empréstimos, acervos e vínculos podiam ser alterados externamente sem validação, permitindo estados inconsistentes (como emprestar exemplar já ocupado ou ultrapassar limites de renovação).
 
-## 3. Princípio da Substituição de Liskov (LSP)
-* **Local e evidência:** A subclasse `EmprestimoBalcao` sobrescreve `Emprestimo.devolver(diasAtraso)` lançando `Error('Devolução em atraso proibida')` sempre que `diasAtraso > 0`.
-* **Consequência:** O contrato R12 estabelece que devoluções com atraso inteiro positivo são válidas. Ao endurecer a pré-condição do supertipo, `EmprestimoBalcao` quebra a substituibilidade para clientes tipados como `Emprestimo`.
-* **Decisão:** Remover `EmprestimoBalcao` e consolidar o comportamento único de devolução em `Emprestimo`, garantindo que `devolver` encerre a circulação e libere automaticamente a disponibilidade do exemplar (R07, R12).
+## 2. Encapsulamento e Proteção de Invariantes (R01–R13)
 
-## 4. Princípio da Segregação de Interfaces (ISP)
-* **Local e evidência:** A interface `OperacoesBiblioteca` agrupa `consultarRegularidade`, `salvarRegistro` e `enviarAviso`. No legado, `ConsultaCadastro.salvarRegistro` e `enviarAviso` lançam `Error('Operação indisponível')`, e o mesmo ocorre nos métodos alheios de `ArquivoEmprestimos` e `MensageriaLeitor`.
-* **Consequência:** Clientes e implementações são obrigados a depender de assinaturas não suportadas, mascarando falhas de contrato em tempo de execução.
-* **Decisão:** Segregar `OperacoesBiblioteca` em três interfaces coesas: `VerificadorRegularidade`, `RepositorioEmprestimo` e `NotificadorLeitor`.
+Para garantir a integridade do domínio tanto em tempo de compilação (TypeScript) quanto em tempo de execução (JavaScript/Node), foram adotadas as seguintes estratégias:
 
-## 5. Princípio da Inversão de Dependência (DIP)
-* **Local e evidência:** `CentralCirculacao` instancia diretamente classes concretas nos seus campos (`public consulta = new ConsultaCadastro()`, `public arquivo = new ArquivoEmprestimos()` e `public mensageria = new MensageriaLeitor()`).
-* **Consequência:** Alto acoplamento com infraestrutura concreta, impedindo a substituição transparente por dublês de teste (`vi.fn()`) e acoplando o domínio a detalhes de persistência e mensageria.
-* **Decisão:** Injetar as abstrações `VerificadorRegularidade`, `RepositorioEmprestimo` e `NotificadorLeitor` no construtor de `PublicadorEmprestimo`, ao qual `CentralCirculacao.publicar` apenas delega a execução.
+* **Campos privados reais (`#`) e imutabilidade (`readonly`):** Classes como `Exemplar` (`#filial`, `#emprestimoAtivo`), `Filial` (`#exemplares`), `Emprestimo` (`#estado`, `#renovacoes`, `#filial`, `#exemplar`, `#leitor`, `#atendente`, `#politica`), `PublicadorEmprestimo` e `CentralCirculacao` utilizam campos privados `#` do ECMAScript. Isso impede adulterações diretas em runtime (como `(emp as any).estado = 'DEVOLVIDO'`).
+* **Identidade de instância vs. patrimônio (`contem` vs. `possui`):** `Filial` mantém `possui(patrimonio)` para consultas por código e `contem(exemplar)` para verificar referência exata (`includes`). Tanto `Exemplar.associarA` quanto `Emprestimo` exigem `filial.contem(exemplar)`, impedindo que um exemplar diferente com o mesmo patrimônio seja vinculado indevidamente.
+* **Atomicidade na construção:** No construtor de `Emprestimo`, todas as pré-condições (entidades válidas, prazo-base inteiro positivo e pertencimento à filial) são verificadas antes de `exemplar.vincular(this)`. Em caso de falha, o exemplar permanece livre (`disponivel() === true`).
+* **Registro da filial de origem:** `Emprestimo` mantém a associação privada `#filial` (`-filial` no diagrama UML) para preservar a rastreabilidade da unidade onde a operação foi aberta.
+* **Proteção do histórico de renovações:** `Emprestimo.listarRenovacoes()` retorna uma cópia profundamente congelada com `Object.freeze`, impedindo mutação externa no array ou nos objetos de renovação.
 
-## 6. Decisões Estruturais Complementares do Domínio
-* **Disponibilidade como invariante derivada (R06, R07):** Removido o booleano mutável `emprestado` de `Exemplar`. O exemplar mantém associação privada `-emprestimoAtivo (0..1)` e `disponivel(): boolean` deriva do estado (`sem empréstimo ativo ou estado DEVOLVIDO`), impedindo liberação arbitrária.
-* **Vínculo bidirecional `Exemplar ↔ Filial` (R04, R05):** `Filial` agrega `Exemplar` (`-exemplares`) e `Exemplar` guarda `-filial (0..1)`. `Filial.contem(exemplar)` compara identidade de instância, bloqueando inclusão em duas filiais simultâneas e abertura de empréstimo fora da filial.
-* **Composição de `Renovacao` (R10):** `Renovacao` possui construtor com visibilidade de pacote (`~Renovacao`) e atributos `{readOnly}`, sendo instanciada exclusivamente por `Emprestimo.renovar` e exposta apenas por cópias imutáveis.
+## 3. Modelagem de `Renovacao`
+
+A classe `Renovacao` é exportada publicamente (em conformidade com o diagrama UML 2.5.1) com atributos `readonly` (`numero` e `diasAdicionais`) e validação estrita no próprio construtor (`numero` inteiro de 1 a 2; `diasAdicionais` inteiro de 1 a 7). A criação de renovações no fluxo de empréstimo ocorre exclusivamente via `Emprestimo.renovar()`, que também garante o teto acumulado de 10 dias extras e bloqueia operações após a devolução.
+
+## 4. Extensibilidade e Inversão de Dependência (OCP e DIP — R14–R16)
+
+* **Padrão Strategy (`PoliticaPrazo`):** A regra de cálculo de prazo base foi extraída para a interface `PoliticaPrazo`, implementada por `PoliticaRegular` (14 dias comum / 17 docente) e `PoliticaRapido` (7 dias comum / 10 docente).
+* **Extensão sem modificação:** Novas políticas de prazo podem ser injetadas em `Emprestimo` ou `CentralCirculacao.abrir` sem alterar nenhuma classe existente do núcleo de domínio.
+* **Segregação de interfaces (ISP):** As dependências externas de publicação foram divididas em três contratos coesos e independentes: `VerificadorRegularidade`, `RepositorioEmprestimo` e `NotificadorLeitor`.
+
+## 5. Fluxo Assíncrono de Publicação (R17–R20)
+
+O método `PublicadorEmprestimo.publicar(emprestimo)` orquestra a publicação seguindo uma cadeia determinística de validações e efeitos assíncronos:
+
+1. **Rejeição antecipada de empréstimo encerrado (R20):** Verifica `emprestimo.consultarEstado() !== 'ATIVO'` logo na entrada. Se estiver `'DEVOLVIDO'`, lança erro imediatamente antes de acionar qualquer colaborador externo.
+2. **Extração de resumo e verificação de regularidade (R17–R18):** Gera o `ResumoRegistro` com `prazoDias` vigente (prazo base somado às renovações) e literal `estado: 'ATIVO'`. Em seguida, consulta `verificador.consultarRegularidade(matricula)`; se irregular, aborta com `Error('Leitor irregular')` sem persistir nem notificar.
+3. **Sequenciamento assíncrono estrito e propagação de falhas (R19):** Executa `await repositorio.salvarRegistro(dados)` e **somente após a resolução dessa `Promise`** aciona `await notificador.enviarAviso(...)`. Caso o repositório ou o notificador rejeite a operação, a exceção é propagada integralmente ao chamador sem etapas posteriores indevidas.
