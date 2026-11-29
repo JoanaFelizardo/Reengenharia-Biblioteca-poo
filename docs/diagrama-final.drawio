@@ -1,74 +1,71 @@
 <mxfile host="Electron" agent="ChatGPT">
   <diagram id="uml" name="Classes UML 2.5.1">
-    <mxGraphModel dx="4726" dy="951" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3600" pageHeight="2620" math="0" shadow="0">
+    <mxGraphModel dx="1381" dy="1166" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3600" pageHeight="2620" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="page-banner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#24415f;strokeColor=#24415f;fontColor=#FFFFFF;fontStyle=1;fontSize=34;align=left;verticalAlign=middle;spacingLeft=35;" value="SISTEMA REFATORADO· DIAGRAMA DE CLASSES UML 2.5.1" vertex="1">
           <mxGeometry height="112" width="3560" x="20" y="12" as="geometry" />
         </mxCell>
-        <mxCell id="page-caption" parent="1" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#DFE8F0;fontSize=19;align=left;verticalAlign=middle;" value="Modelo do código legado; CategoriaLeitor, EstadoEmprestimo e ResumoRegistro são aliases TypeScript" vertex="1">
+        <mxCell id="page-caption" parent="1" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#DFE8F0;fontSize=19;align=left;verticalAlign=middle;" value="Modelo do sistema refatorado: CategoriaLeitor, EstadoEmprestimo e ResumoRegistro são aliases TypeScript" vertex="1">
           <mxGeometry height="33" width="3500" x="60" y="83" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial" parent="1" style="group;container=1;collapsible=0;" value="" vertex="1">
-          <mxGeometry height="340" width="620" x="110" y="190" as="geometry" />
+          <mxGeometry height="360" width="620" x="110" y="190" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-head" parent="uml-filial" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" value="&lt;b&gt;Filial&lt;/b&gt;" vertex="1">
-          <mxGeometry height="58" width="620" as="geometry" />
+          <mxGeometry height="61.411764705882355" width="620" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-attrs" parent="uml-filial" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="68" width="620" y="58" as="geometry" />
+          <mxGeometry height="72" width="620" y="61.411764705882355" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-ops" parent="uml-filial" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="214" width="620" y="126" as="geometry" />
+          <mxGeometry height="226.58823529411765" width="620" y="133.41176470588235" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-a0" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+codigo: string {readOnly}" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="58" as="geometry" />
+          <mxGeometry height="36" width="595" x="13" y="61.411764705882355" as="geometry" />
         </mxCell>
-        <mxCell id="uml-filial-a1" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+nome: string" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="92" as="geometry" />
+        <mxCell id="uml-filial-a1" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+nome: string&amp;nbsp;&amp;nbsp;{readOnly}&amp;nbsp;" vertex="1">
+          <mxGeometry height="36" width="595" x="13" y="97.41176470588235" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-o0" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+Filial(codigo: string, nome: string)" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="126" as="geometry" />
+          <mxGeometry height="36" width="595" x="13" y="133.41176470588235" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-o1" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+incluir(exemplar: Exemplar): void" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="160" as="geometry" />
+          <mxGeometry height="36" width="595" x="13" y="169.41176470588235" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-o2" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+retirar(patrimonio: string): Exemplar" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="194" as="geometry" />
+          <mxGeometry height="36" width="595" x="13" y="205.41176470588235" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-o3" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+consultar(patrimonio: string): Exemplar [0..1]" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="228" as="geometry" />
+          <mxGeometry height="36" width="595" x="13" y="241.41176470588235" as="geometry" />
         </mxCell>
         <mxCell id="uml-filial-o4" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+possui(patrimonio: string): boolean" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="262" as="geometry" />
+          <mxGeometry height="36" width="595" x="13" y="277.4117647058824" as="geometry" />
         </mxCell>
-        <mxCell id="uml-filial-o5" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+quantidade(): number" vertex="1">
-          <mxGeometry height="34" width="595" x="13" y="296" as="geometry" />
+        <mxCell id="uml-filial-o5" parent="uml-filial" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+quantidade(): number&lt;div&gt;+contem(exemplar: Exemplar): boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="595" x="13" y="313.4117647058824" as="geometry" />
         </mxCell>
         <mxCell id="uml-exemplar" parent="1" style="group;container=1;collapsible=0;" value="" vertex="1">
-          <mxGeometry height="220" width="760" x="940" y="190" as="geometry" />
+          <mxGeometry height="264" width="760" x="930" y="139.41" as="geometry" />
         </mxCell>
         <mxCell id="uml-exemplar-head" parent="uml-exemplar" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" value="&lt;b&gt;Exemplar&lt;/b&gt;" vertex="1">
           <mxGeometry height="62.549019607843135" width="573.5849056603773" as="geometry" />
         </mxCell>
         <mxCell id="uml-exemplar-attrs" parent="uml-exemplar" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="110" width="573.5849056603773" y="62.549019607843135" as="geometry" />
+          <mxGeometry height="78" width="573.58" y="62.55" as="geometry" />
         </mxCell>
         <mxCell id="uml-exemplar-ops" parent="uml-exemplar" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="47.450980392156865" width="573.5849056603773" y="172.54901960784315" as="geometry" />
+          <mxGeometry height="122" width="573.58" y="142" as="geometry" />
         </mxCell>
         <mxCell id="uml-exemplar-a0" parent="uml-exemplar" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+patrimonio: string {readOnly}" vertex="1">
           <mxGeometry height="36.666666666666664" width="549.6855345911949" x="12.427672955974844" y="62.549019607843135" as="geometry" />
         </mxCell>
-        <mxCell id="uml-exemplar-a1" parent="uml-exemplar" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+titulo: string" vertex="1">
+        <mxCell id="uml-exemplar-a1" parent="uml-exemplar" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+titulo: string&amp;nbsp;{readOnly}" vertex="1">
           <mxGeometry height="36.666666666666664" width="549.6855345911949" x="12.427672955974844" y="99.21568627450979" as="geometry" />
         </mxCell>
-        <mxCell id="uml-exemplar-a2" parent="uml-exemplar" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="- emprestado: boolean = false" vertex="1">
-          <mxGeometry height="36.666666666666664" width="549.6855345911949" x="11.949685534591195" y="123.36085761407365" as="geometry" />
-        </mxCell>
-        <mxCell id="uml-exemplar-o0" parent="uml-exemplar" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+Exemplar(patrimonio: string, titulo: string)&lt;div&gt;+ disponivel(): boolean&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45.23364485981308" width="549.6855345911949" x="12.427672955974844" y="174.7663551401869" as="geometry" />
+        <mxCell id="uml-exemplar-o0" parent="uml-exemplar" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+Exemplar(patrimonio: string, titulo: string)&lt;div&gt;+ disponivel(): boolean&lt;/div&gt;&lt;div&gt;+associarA(filial: Filial | null): void&lt;/div&gt;&lt;div&gt;+vincular(emprestimo: Emprestimo | null): void&lt;/div&gt;" vertex="1">
+          <mxGeometry width="549.69" x="12.43" y="200.59" as="geometry" />
         </mxCell>
         <mxCell id="uml-leitor" parent="1" style="group;container=1;collapsible=0;" value="" vertex="1">
           <mxGeometry height="238" width="610" x="1800" y="190" as="geometry" />
@@ -85,10 +82,10 @@
         <mxCell id="uml-leitor-a0" parent="uml-leitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+matricula: string {readOnly}" vertex="1">
           <mxGeometry height="34" width="585" x="13" y="58" as="geometry" />
         </mxCell>
-        <mxCell id="uml-leitor-a1" parent="uml-leitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+nome: string" vertex="1">
+        <mxCell id="uml-leitor-a1" parent="uml-leitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+nome: string {readOnly}" vertex="1">
           <mxGeometry height="34" width="585" x="13" y="92" as="geometry" />
         </mxCell>
-        <mxCell id="uml-leitor-a2" parent="uml-leitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+categoria: CategoriaLeitor" vertex="1">
+        <mxCell id="uml-leitor-a2" parent="uml-leitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+categoria: CategoriaLeitor {readOnly}" vertex="1">
           <mxGeometry height="34" width="585" x="13" y="126" as="geometry" />
         </mxCell>
         <mxCell id="uml-leitor-o0" parent="uml-leitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+Leitor(matricula: string, nome: string," vertex="1">
@@ -112,7 +109,7 @@
         <mxCell id="uml-atendente-a0" parent="uml-atendente" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+matricula: string {readOnly}" vertex="1">
           <mxGeometry height="34" width="575" x="13" y="58" as="geometry" />
         </mxCell>
-        <mxCell id="uml-atendente-a1" parent="uml-atendente" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+nome: string" vertex="1">
+        <mxCell id="uml-atendente-a1" parent="uml-atendente" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+nome: string {readOnly}" vertex="1">
           <mxGeometry height="34" width="575" x="13" y="92" as="geometry" />
         </mxCell>
         <mxCell id="uml-atendente-o0" parent="uml-atendente" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+Atendente(matricula: string, nome: string)" vertex="1">
@@ -172,7 +169,7 @@
         <mxCell id="uml-emprestimo-o4" parent="uml-emprestimo" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+consultarEstado(): EstadoEmprestimo" vertex="1">
           <mxGeometry height="34" width="975" x="13" y="296" as="geometry" />
         </mxCell>
-        <mxCell id="uml-emprestimo-o5" parent="uml-emprestimo" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+listarRenovacoes(): ReadonlyArray&amp;lt;{ numero: number; diasAdicionais: number }&amp;gt;" vertex="1">
+        <mxCell id="uml-emprestimo-o5" parent="uml-emprestimo" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+listarRenovacoes(): ReadonlyArray&amp;lt;{ numero: number; diasAdicionais: number }&amp;gt;&lt;div&gt;+resumo(): ResumoRegistr&lt;/div&gt;" vertex="1">
           <mxGeometry height="34" width="975" x="13" y="330" as="geometry" />
         </mxCell>
         <mxCell id="uml-renovacao" parent="1" style="group;container=1;collapsible=0;" value="" vertex="1">
@@ -197,19 +194,19 @@
           <mxGeometry height="34" width="645" x="13" y="126" as="geometry" />
         </mxCell>
         <mxCell id="uml-emprestimobalcao" parent="1" style="group;container=1;collapsible=0;" value="" vertex="1">
-          <mxGeometry height="136" width="670" x="2440" y="1420" as="geometry" />
+          <mxGeometry height="130" width="747.5" x="2440" y="1420" as="geometry" />
         </mxCell>
         <mxCell id="uml-emprestimobalcao-head" parent="uml-emprestimobalcao" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" value="&lt;b&gt;PublicadorEmprestimo&lt;/b&gt;" vertex="1">
-          <mxGeometry height="58" width="670" as="geometry" />
+          <mxGeometry height="42.06" width="747.5" as="geometry" />
         </mxCell>
         <mxCell id="uml-emprestimobalcao-attrs" parent="uml-emprestimobalcao" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="34" width="670" y="58" as="geometry" />
+          <mxGeometry height="19.51" width="747.5" y="40.49" as="geometry" />
         </mxCell>
         <mxCell id="uml-emprestimobalcao-ops" parent="uml-emprestimobalcao" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="44" width="670" y="92" as="geometry" />
+          <mxGeometry height="78" width="747.5" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="uml-emprestimobalcao-o0" parent="uml-emprestimobalcao" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+publicar(emprestimo: Emprestimo): Promise&amp;lt;void&amp;gt;" vertex="1">
-          <mxGeometry height="34" width="645" x="13" y="92" as="geometry" />
+        <mxCell id="uml-emprestimobalcao-o0" parent="uml-emprestimobalcao" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="&lt;div&gt;+PublicadorEmprestimo(verificador: VerificadorRegularidade, repositorio: RepositorioEmprestimo, notificador: NotificadorLeitor)&lt;/div&gt;+publicar(emprestimo: Emprestimo): Promise&amp;lt;void&amp;gt;" vertex="1">
+          <mxGeometry height="32.5" width="719.608208955224" x="10.003731343283562" y="74.75117647058823" as="geometry" />
         </mxCell>
         <mxCell id="uml-mensagerialeitor" parent="1" style="group;container=1;collapsible=0;" value="" vertex="1">
           <mxGeometry height="204" width="830" x="3030" y="1820" as="geometry" />
@@ -226,7 +223,7 @@
         <mxCell id="uml-mensagerialeitor-o0" parent="uml-mensagerialeitor" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+consultarRegularidade(matricula: string): boolean" vertex="1">
           <mxGeometry height="34" width="805" x="13" y="92" as="geometry" />
         </mxCell>
-        <mxCell id="edge-filial-exemplar" edge="1" parent="1" source="uml-filial" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=diamond;entryX=0.00000;entryY=0.51961;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;startFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="uml-exemplar" value="">
+        <mxCell id="edge-filial-exemplar" edge="1" parent="1" source="uml-filial" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=diamond;entryX=0.00000;entryY=0.51961;entryPerimeter=0;endArrow=none;endFill=0;endSize=15;startFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="uml-exemplar" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="780" y="370" as="sourcePoint" />
           </mxGeometry>
@@ -236,7 +233,7 @@
             <mxPoint x="-65" y="31" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="endpoint-filial-exemplar-start" connectable="0" parent="edge-filial-exemplar" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
+        <mxCell id="endpoint-filial-exemplar-start" connectable="0" parent="edge-filial-exemplar" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..1" vertex="1">
           <mxGeometry height="29" relative="1" width="65" x="-0.9008" as="geometry">
             <mxPoint x="12" y="27" as="offset" />
           </mxGeometry>
@@ -253,7 +250,7 @@
         <mxCell id="edge-central-emprestimo" edge="1" parent="1" source="uml-centralcirculacao" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=1.00000;exitY=0.47899;exitPerimeter=0;entryX=0.00000;entryY=0.51070;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;" target="uml-emprestimo" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="endpoint-central-emprestimo-0" connectable="0" parent="edge-central-emprestimo" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="+emprestimos" vertex="1">
+        <mxCell id="endpoint-central-emprestimo-0" connectable="0" parent="edge-central-emprestimo" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="-emprestimos" vertex="1">
           <mxGeometry height="29" relative="1" width="144" x="0.72" as="geometry">
             <mxPoint x="-118" y="-64" as="offset" />
           </mxGeometry>
@@ -263,7 +260,7 @@
             <mxPoint x="-112" y="11" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="endpoint-central-emprestimo-start" connectable="0" parent="edge-central-emprestimo" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
+        <mxCell id="endpoint-central-emprestimo-start" connectable="0" parent="edge-central-emprestimo" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
           <mxGeometry height="29" relative="1" width="75" x="-0.9" as="geometry">
             <mxPoint x="6" y="-46" as="offset" />
           </mxGeometry>
@@ -273,12 +270,13 @@
             <mxPoint x="-522" y="-661" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-emprestimo-exemplar" edge="1" parent="1" source="uml-emprestimo-head" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;entryX=0.5;entryY=1;endArrow=open;endFill=0;endSize=15;entryDx=0;entryDy=0;" target="uml-exemplar-o0" value="">
+        <mxCell id="edge-emprestimo-exemplar" edge="1" parent="1" source="uml-emprestimo-head" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;endFill=0;endSize=15;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="uml-exemplar-ops" value="">
           <mxGeometry relative="1" x="0.1924" as="geometry">
             <Array as="points">
               <mxPoint x="1720" y="600" />
               <mxPoint x="1620" y="520" />
             </Array>
+            <mxPoint x="1220" y="420" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="endpoint-emprestimo-exemplar-1" connectable="0" parent="edge-emprestimo-exemplar" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
@@ -286,8 +284,8 @@
             <mxPoint x="14" y="21" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="endpoint-emprestimo-exemplar-start" connectable="0" parent="edge-emprestimo-exemplar" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
-          <mxGeometry height="29" relative="1" width="75" x="-0.8983" as="geometry">
+        <mxCell id="endpoint-emprestimo-exemplar-start" connectable="0" parent="edge-emprestimo-exemplar" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..1" vertex="1">
+          <mxGeometry height="29" relative="1" width="75" x="-0.8956" as="geometry">
             <mxPoint x="5" y="-37" as="offset" />
           </mxGeometry>
         </mxCell>
@@ -298,14 +296,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="endpoint-emprestimo-leitor-0" connectable="0" parent="edge-emprestimo-leitor" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="+leitor" vertex="1">
+        <mxCell id="endpoint-emprestimo-leitor-0" connectable="0" parent="edge-emprestimo-leitor" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="-leitor" vertex="1">
           <mxGeometry height="29" relative="1" width="84" x="0.72" as="geometry">
             <mxPoint x="14" y="-22" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="endpoint-emprestimo-leitor-1" connectable="0" parent="edge-emprestimo-leitor" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
           <mxGeometry height="29" relative="1" width="75" x="0.9" as="geometry">
-            <mxPoint x="14" y="21" as="offset" />
+            <mxPoint x="-14" y="36" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="endpoint-emprestimo-leitor-start" connectable="0" parent="edge-emprestimo-leitor" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
@@ -321,7 +319,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="endpoint-emprestimo-atendente-0" connectable="0" parent="edge-emprestimo-atendente" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="+atendente" vertex="1">
+        <mxCell id="endpoint-emprestimo-atendente-0" connectable="0" parent="edge-emprestimo-atendente" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="-atendente" vertex="1">
           <mxGeometry height="29" relative="1" width="120" x="0.72" as="geometry">
             <mxPoint x="14" y="-22" as="offset" />
           </mxGeometry>
@@ -336,7 +334,7 @@
             <mxPoint x="-95" y="-49" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-emprestimo-renovacao" edge="1" parent="1" source="uml-emprestimo" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=diamond;exitX=1.00000;exitY=0.52941;exitPerimeter=0;entryX=0.00000;entryY=0.60000;entryPerimeter=0;endArrow=open;endFill=0;endSize=15;startFill=1;" target="uml-renovacao" value="">
+        <mxCell id="edge-emprestimo-renovacao" edge="1" parent="1" source="uml-emprestimo" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=diamond;exitX=1.00000;exitY=0.52941;exitPerimeter=0;entryX=0.00000;entryY=0.60000;entryPerimeter=0;endArrow=none;endFill=0;endSize=15;startFill=1;" target="uml-renovacao" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="endpoint-emprestimo-renovacao-0" connectable="0" parent="edge-emprestimo-renovacao" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="-renovacoes" vertex="1">
@@ -349,7 +347,7 @@
             <mxPoint x="-56" y="21" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="endpoint-emprestimo-renovacao-start" connectable="0" parent="edge-emprestimo-renovacao" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
+        <mxCell id="endpoint-emprestimo-renovacao-start" connectable="0" parent="edge-emprestimo-renovacao" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
           <mxGeometry height="29" relative="1" width="75" x="-0.9009" as="geometry">
             <mxPoint x="20" y="-49" as="offset" />
           </mxGeometry>
@@ -357,18 +355,18 @@
         <mxCell id="edge-consulta-realiza" edge="1" parent="1" source="uml-consultacadastro-head" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=block;endFill=0;endSize=20;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.431;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="uml-operacoesbiblioteca-ops" value="">
           <mxGeometry relative="1" x="-0.1417" as="geometry">
             <Array as="points">
-              <mxPoint x="280" y="2055" />
-              <mxPoint x="360" y="1975" />
+              <mxPoint x="520" y="2066.45" />
+              <mxPoint x="600" y="1986.45" />
             </Array>
-            <mxPoint x="640" y="1820" as="targetPoint" />
+            <mxPoint x="880" y="1831.45" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="edge-arquivo-realiza" edge="1" parent="1" source="uml-arquivoemprestimos-head" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=block;endFill=0;endSize=20;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="uml-operacoesbiblioteca-ops" value="">
           <mxGeometry relative="1" x="-0.1189" as="geometry">
             <Array as="points">
-              <mxPoint x="1020" y="2100" />
+              <mxPoint x="1260" y="2111.45" />
             </Array>
-            <mxPoint x="687.0002" y="2120" as="targetPoint" />
+            <mxPoint x="927.0002" y="2131.45" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-4" edge="1" parent="1" source="uml-emprestimo-head" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;entryX=1.005;entryY=0.778;endArrow=open;endFill=0;endSize=15;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryPerimeter=0;" target="uml-filial" value="">
@@ -396,50 +394,50 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="uml-operacoesbiblioteca-head" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" value="«interface»&lt;div&gt;&lt;b&gt;PoliticaPrazo&lt;/b&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="58" width="910" x="230" y="1586" as="geometry" />
+          <mxGeometry height="58" width="910" x="470" y="1597.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-operacoesbiblioteca-attrs" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="34" width="910" x="230" y="1644" as="geometry" />
+          <mxGeometry height="34" width="910" x="470" y="1655.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-operacoesbiblioteca-ops" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="44" width="910" x="230" y="1678" as="geometry" />
+          <mxGeometry height="44" width="910" x="470" y="1689.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-operacoesbiblioteca-o0" parent="1" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+ calcularPrazoBase(categoria: CategoriaLeitor): number" vertex="1">
-          <mxGeometry height="34" width="885" x="243" y="1678" as="geometry" />
+          <mxGeometry height="34" width="885" x="483" y="1689.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-consultacadastro-head" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" value="&lt;b&gt;PoliticaRegular&lt;/b&gt;" vertex="1">
-          <mxGeometry height="58" width="800" x="-210" y="2048" as="geometry" />
+          <mxGeometry height="58" width="800" x="30" y="2059.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-consultacadastro-attrs" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="34" width="800" x="-210" y="2106" as="geometry" />
+          <mxGeometry height="34" width="800" x="30" y="2117.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-consultacadastro-ops" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="58" width="800" x="-210" y="2140" as="geometry" />
+          <mxGeometry height="58" width="800" x="30" y="2151.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-consultacadastro-o0" parent="1" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+calcularPrazoBase(categoria: CategoriaLeitor): number" vertex="1">
-          <mxGeometry height="34" width="775" x="-197" y="2140" as="geometry" />
+          <mxGeometry height="34" width="775" x="43" y="2151.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-arquivoemprestimos-head" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" value="&lt;b&gt;PoliticaRapido&lt;/b&gt;" vertex="1">
-          <mxGeometry height="58" width="820" x="718" y="2048" as="geometry" />
+          <mxGeometry height="58" width="820" x="958" y="2059.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-arquivoemprestimos-attrs" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="34" width="820" x="718" y="2106" as="geometry" />
+          <mxGeometry height="34" width="820" x="958" y="2117.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-arquivoemprestimos-ops" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#34516D;strokeWidth=1.3;" value="" vertex="1">
-          <mxGeometry height="44" width="820" x="718" y="2140" as="geometry" />
+          <mxGeometry height="44" width="820" x="958" y="2151.45" as="geometry" />
         </mxCell>
         <mxCell id="uml-arquivoemprestimos-o0" parent="1" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+calcularPrazoBase(categoria: CategoriaLeitor): number" vertex="1">
-          <mxGeometry height="34" width="795" x="731" y="2140" as="geometry" />
+          <mxGeometry height="34" width="795" x="971" y="2151.45" as="geometry" />
         </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-24" edge="1" parent="1" source="uml-operacoesbiblioteca-head" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;endArrow=open;endFill=0;endSize=15;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uml-emprestimo-ops" value="">
+        <mxCell id="oDJA5hKDQOot2_e1YLP9-24" edge="1" parent="1" source="uml-operacoesbiblioteca-head" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=open;exitX=0.5;exitY=0;entryX=0.5;entryY=1;endArrow=none;endFill=0;endSize=15;exitDx=0;exitDy=0;entryDx=0;entryDy=0;startFill=0;" target="uml-emprestimo-ops" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1060" y="1284" as="sourcePoint" />
             <mxPoint x="1430" y="1336" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-25" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-24" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="- politica" vertex="1">
-          <mxGeometry height="29" relative="1" width="144" x="0.72" as="geometry">
-            <mxPoint x="-414" y="85" as="offset" />
+          <mxGeometry height="29" relative="1" width="144" x="0.7194" as="geometry">
+            <mxPoint x="-698" y="354" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-26" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-24" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
@@ -453,8 +451,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-28" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-24" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="- exemplar" vertex="1">
-          <mxGeometry height="29" relative="1" width="144" x="0.72" as="geometry">
-            <mxPoint x="-354" y="-767" as="offset" />
+          <mxGeometry height="29" relative="1" width="144" x="0.7194" as="geometry">
+            <mxPoint x="-458" y="-758" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oo6nxav7Vthsc5FjZC3A-6" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-24" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="-emprestimoAtivo" vertex="1">
+          <mxGeometry height="29" relative="1" width="144" x="0.7194" as="geometry">
+            <mxPoint x="-138" y="-556" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-10" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E9F0F6;strokeColor=#34516D;strokeWidth=2;fontColor=#192D42;fontSize=22;align=center;verticalAlign=middle;" value="&lt;div&gt;&lt;b&gt;«interface»&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;RepositorioEmprestimo&lt;/b&gt;&lt;/div&gt;" vertex="1">
@@ -481,25 +484,20 @@
         <mxCell id="oDJA5hKDQOot2_e1YLP9-20" parent="1" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#192D42;fontSize=20;align=left;verticalAlign=middle;" value="+enviarAviso(matricula: string, mensagem: string): Promise&amp;lt;void&amp;gt;" vertex="1">
           <mxGeometry height="34" width="805" x="2370.5" y="2162" as="geometry" />
         </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-29" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=open;endFill=0;endSize=15;startFill=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" value="">
+        <mxCell id="oDJA5hKDQOot2_e1YLP9-29" edge="1" parent="1" source="uml-emprestimobalcao" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=open;endFill=0;endSize=15;startFill=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="2790" y="1556" as="sourcePoint" />
             <mxPoint x="2080" y="1820" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-30" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-29" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="-repositorio" vertex="1">
-          <mxGeometry height="29" relative="1" width="132" x="0.7215" as="geometry">
+          <mxGeometry height="29" relative="1" width="132" x="0.7301" as="geometry">
             <mxPoint x="31" y="-98" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-31" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-29" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
-          <mxGeometry height="29" relative="1" width="75" x="0.8984" as="geometry">
+          <mxGeometry height="29" relative="1" width="75" x="0.9015" as="geometry">
             <mxPoint x="54" y="-17" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-32" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-29" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
-          <mxGeometry height="29" relative="1" width="75" x="-0.963" as="geometry">
-            <mxPoint x="-39" y="29" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-33" edge="1" parent="1" source="uml-emprestimobalcao" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;exitX=0.518;exitY=0.999;endArrow=open;endFill=0;endSize=15;startFill=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uml-mensagerialeitor-head" value="">
@@ -518,12 +516,7 @@
             <mxPoint x="54" y="-17" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-36" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-33" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
-          <mxGeometry height="29" relative="1" width="75" x="-0.9719" as="geometry">
-            <mxPoint x="14" y="29" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-37" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=open;endFill=0;endSize=15;startFill=0;entryX=0.522;entryY=0.015;entryDx=0;entryDy=0;entryPerimeter=0;" target="oDJA5hKDQOot2_e1YLP9-17" value="">
+        <mxCell id="oDJA5hKDQOot2_e1YLP9-37" edge="1" parent="1" source="uml-emprestimobalcao-ops" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=open;endFill=0;endSize=15;startFill=0;entryX=0.522;entryY=0.015;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.517;exitY=0.998;exitDx=0;exitDy=0;exitPerimeter=0;" target="oDJA5hKDQOot2_e1YLP9-17" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="2790" y="1560" as="sourcePoint" />
             <mxPoint x="2790" y="2010" as="targetPoint" />
@@ -537,11 +530,6 @@
         <mxCell id="oDJA5hKDQOot2_e1YLP9-39" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-37" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
           <mxGeometry height="29" relative="1" width="75" x="0.6717" as="geometry">
             <mxPoint x="9" y="23" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-40" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-37" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
-          <mxGeometry height="29" relative="1" width="75" x="-0.9765" as="geometry">
-            <mxPoint x="10" y="84" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oDJA5hKDQOot2_e1YLP9-45" edge="1" parent="1" source="uml-centralcirculacao-ops" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;entryX=0.5;entryY=0;endArrow=open;endFill=0;endSize=15;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="uml-emprestimobalcao" value="">
@@ -559,27 +547,26 @@
             <mxPoint x="-435" y="-73" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-47" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-45" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..1" vertex="1">
+        <mxCell id="oDJA5hKDQOot2_e1YLP9-47" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-45" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
           <mxGeometry height="29" relative="1" width="75" x="0.9679" as="geometry">
             <mxPoint x="-8" y="-62" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-48" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-45" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="0..*" vertex="1">
+        <mxCell id="oDJA5hKDQOot2_e1YLP9-48" connectable="0" parent="oDJA5hKDQOot2_e1YLP9-45" style="text;html=1;whiteSpace=wrap;resizable=0;rotatable=0;fillColor=none;strokeColor=none;fontColor=#34516D;fontSize=18;align=left;verticalAlign=middle;" value="1" vertex="1">
           <mxGeometry height="29" relative="1" width="75" x="-0.9227" as="geometry">
             <mxPoint x="-78" y="4" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-49" edge="1" parent="1" source="uml-emprestimobalcao" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=block;endFill=0;endSize=20;entryX=1;entryY=0.75;entryDx=0;entryDy=0;exitX=0.617;exitY=0.007;exitDx=0;exitDy=0;exitPerimeter=0;" target="uml-emprestimo" value="">
-          <mxGeometry relative="1" x="0.5757" as="geometry">
+        <mxCell id="oo6nxav7Vthsc5FjZC3A-9" edge="1" parent="1" source="uml-emprestimobalcao" style="edgeStyle=none;rounded=0;html=1;strokeColor=#3A5878;strokeWidth=2.4;startArrow=none;endArrow=none;dashed=1;dashPattern=11 8;endArrow=open;endFill=0;exitX=0.75;exitY=0;entryX=1;entryY=0.75;fontColor=#34516D;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;labelBackgroundColor=#FFFFFF;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uml-emprestimo" value="«use»">
+          <mxGeometry relative="1" x="0.002" y="-5" as="geometry">
+            <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="2810" y="1170" />
+              <mxPoint x="2980" y="1260" />
+              <mxPoint x="2890" y="1190" />
             </Array>
-            <mxPoint x="1957" y="1674" as="sourcePoint" />
-            <mxPoint x="1650" y="1290" as="targetPoint" />
+            <mxPoint x="2887" y="1420" as="sourcePoint" />
+            <mxPoint x="2896" y="1200" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="oDJA5hKDQOot2_e1YLP9-50" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(52, 81, 109); font-family: &amp;quot;DejaVu Sans&amp;quot;; font-size: 21px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;«use»&lt;/span&gt;" vertex="1">
-          <mxGeometry height="50" width="80" x="2820" y="1190" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
