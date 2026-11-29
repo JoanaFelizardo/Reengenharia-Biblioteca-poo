@@ -325,7 +325,7 @@ export class PublicadorEmprestimo{
     await this.repositorio.salvarRegistro(dados);
     await this.notificador.enviarAviso(
       dados.matricula,
-      'Empréstimo ${dados.codigo}: prazo de ${dados.prazoDias} dias.'
+      `Empréstimo ${dados.codigo}: prazo de ${dados.prazoDias} dias.`
     );
   }
 }
