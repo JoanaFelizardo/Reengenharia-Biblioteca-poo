@@ -91,10 +91,12 @@ export class Filial {
     return this.#exemplares.find(e => e.patrimonio === patrimonio);
   }
 
+  // busca pelo código
   possui(patrimonio: string): boolean {
     return this.consultar(patrimonio) !== undefined;
   }
-
+  
+  // compara a instância exata na memória
   contem(exemplar: Exemplar): boolean {
     return this.#exemplares.includes(exemplar);
   }
