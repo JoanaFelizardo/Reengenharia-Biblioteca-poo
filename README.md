@@ -1,36 +1,21 @@
-# Avaliação Prática Integradora de POO — Biblioteca Comunitária
+# Sistema de Biblioteca Comunitária — Refatoração Orientada a Objetos (UML 2.5.1 + TypeScript)
 
-**Material da avaliação prática integradora — Biblioteca Comunitária.**
+Refatoração do módulo de circulação de biblioteca (`src/legado.ts`), aplicando princípios **SOLID**, encapsulamento estrito em tempo de compilação e execução (campos privados `#` do ECMAScript), polimorfismo de políticas de prazo e orquestração assíncrona de publicação de empréstimos (contratos **R01–R20**).
 
-Trabalho **individual**, com prazo de **duas semanas** e entrega única. Todos os requisitos R01–R20 e cenários T01–T20 são conhecidos desde o início. Não haverá liberação de novo requisito.
+---
 
-## Material fornecido
+## Estrutura do Repositório
 
-- `AVALIACAO_BIBLIOTECA.pdf`: enunciado completo e autoexplicativo, incluindo contratos, exemplos, testes, rubrica, defesa individual, registro de IA e diagrama do legado em página A3.
-- `src/legado.ts`: código legado intencionalmente problemático.
-- `tests/legado.test.ts`: quatro testes de caracterização de comportamentos válidos.
-- `docs/legado-completo.drawio`: **diagrama integrado e editável** UML; também há versões `.svg` e `.png`.
-- `docs/uso-ia.md`: declaração obrigatória e ficha de registro de prompts, caso tenha utilizado IA generativa.
-- `package.json` e `tsconfig.json`: configuração TypeScript e Vitest.
+* **`src/legado.ts`**: Implementação refatorada do domínio (`Exemplar`, `Filial`, `Leitor`, `Atendente`, `Renovacao`, `Emprestimo`, `CentralCirculacao`, `PublicadorEmprestimo` e políticas de prazo).
+* **`tests/legado.test.ts`**: Suíte de testes unitários com Vitest cobrindo os 20 contratos (**T01–T20**), proteção de estado em runtime (`#`) e sequenciamento assíncrono com `Promise` pendente.
+* **`docs/diagrama-final.drawio` / `docs/diagrama-final.png` / `docs/diagrama-final.jpg`**: Diagrama de classes UML 2.5.1 sincronizado com o código final.
+* **`docs/decisoes.md`**: Diagnóstico do legado e justificativas arquiteturais (encapsulamento, SOLID e fluxo assíncrono).
+* **`docs/uso-ia.md`**: Registro declaratório e rastreabilidade do uso de IA generativa nas etapas permitidas.
 
-## Comandos
+---
 
-```bash
-npm install
-npm run typecheck
-npm test
-```
+## Principais Decisões de Arquitetura
 
-A implementação final poderá alterar a organização do código e os nomes de classes, respeitando os contratos do enunciado. As quatro caracterizações iniciais são apenas o ponto de partida; os cenários T01–T20 exigem evidências complementares.
-
-O pacote **não contém o gabarito**. O PDF não permite seleção/cópia convencional de texto, mas o diagrama `.drawio` pode ser editado e ampliado.
-
-## Observações sobre os contratos de circulação
-
-Na solução, **qualquer forma pública de abrir um empréstimo** deverá preservar vínculo do exemplar com a filial, exclusividade da circulação e ausência de alterações parciais. Os requisitos R05–R08 devem ser satisfeitos independentemente das operações públicas utilizadas. Consulte o enunciado para os critérios de aceitação.
-
-A estrutura e as assinaturas do código legado não precisam ser mantidas. Se os testes iniciais dependerem de campos públicos retirados na refatoração, atualize-os para observar os mesmos comportamentos válidos por operações públicas.
-
-## Pertencimento ao acervo
-
-O número de patrimônio deve ser único **dentro de cada filial**, sem exigência de cadastro global: dois objetos `Exemplar` distintos podem ter o mesmo número em filiais diferentes. Entretanto, a **mesma instância física** não pode integrar dois acervos simultaneamente. Após retirada válida de um exemplar livre, ele poderá ser incluído em outra filial se não houver duplicidade de patrimônio nesse destino. Não é necessário desenvolver um módulo de transferências; consulte R04 e T04.
+* **Encapsulamento e Invariantes (R01–R13):** Atributos internos e colaboradores são protegidos com campos privados `#` e `readonly`. A integridade referencial entre `Filial`, `Exemplar` e `Emprestimo` é validada por identidade de instância (`contem(exemplar)`) e construção atômica.
+* **Extensibilidade e Inversão de Dependência (OCP / DIP — R14–R16):** O cálculo de prazo-base foi desacoplado por meio da interface `PoliticaPrazo` (`PoliticaRegular` e `PoliticaRapido`), permitindo adicionar novas políticas sem modificar `Emprestimo` ou `CentralCirculacao`.
+* **Segregação de Interfaces e Publicação Assíncrona (ISP — R17–R20):** `PublicadorEmprestimo` depende das interfaces `VerificadorRegularidade`, `RepositorioEmprestimo` e `NotificadorLeitor`, garantindo rejeição antecipada de empréstimos devolvidos, validação de regularidade e execução sequencial (`salvarRegistro` antes de `enviarAviso`) com propagação de falhas.
