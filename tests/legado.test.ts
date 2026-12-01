@@ -1,20 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import {
-  Atendente,
-  CentralCirculacao,
-  Emprestimo,
-  Exemplar,
-  Filial,
-  Leitor,
-  NotificadorLeitor,
-  PoliticaPrazo,
-  PoliticaRapido,
-  PoliticaRegular,
-  PublicadorEmprestimo,
-  Renovacao,
-  RepositorioEmprestimo,
-  VerificadorRegularidade,
-} from '../src/legado';
+import { Atendente, CentralCirculacao, Emprestimo, Exemplar, Filial, Leitor, NotificadorLeitor, PoliticaPrazo, PoliticaRapido, PoliticaRegular, PublicadorEmprestimo, Renovacao, RepositorioEmprestimo, VerificadorRegularidade} from '../src/legado';
 
 
 
